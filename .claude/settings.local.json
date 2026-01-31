@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(tree:*)",
+      "Bash(python manage.py makemigrations:*)",
+      "Bash(python manage.py migrate:*)",
+      "Bash(python3:*)",
+      "Bash(PYTHONPATH=/home/aftercode/workspace/intership/garderie-app python3:*)",
+      "Bash(PYTHONPATH=. python3:*)"
+    ]
+  }
+}
